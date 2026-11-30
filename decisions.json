@@ -1,6 +1,43 @@
 {
- "generated": "2026-11-27",
+ "generated": "2026-11-30",
  "decisions": [
+  {
+   "id": "ukftt-grc-2026-1611",
+   "title": "Fahim Khan v The Information Commission",
+   "citation": "[2026] UKFTT 1611 (GRC)",
+   "url": "https://caselaw.nationalarchives.gov.uk/ukftt/grc/2026/1611",
+   "court": "FTT (GRC)",
+   "date": "2026-11-30",
+   "topics": [
+    "FOI / EIR",
+    "Data protection"
+   ],
+   "snippet": "1. On 20 August 2025 the Applicant applied to the Tribunal for an order pursuant to section 166 of the Data Protection Act 2018 (“2018 Act”). The Applicant seeks an order requiring the Information Commissioner, now called the Information Commission (“the IC”), to take further steps to progress their complaint referenced IC-402195-C7Q2. 2. The complaint dated 17 June 2025 concerns the handling of the Applicant’s subject access request (“SAR”) by the University of Law (“UOL”). The Applicant says the SAR sought specific correspondence related to a decision regarding their reasonable adjustments. The UOL had stated that no such correspondence could be located. 3. On 25 July 2025, the IC’s case o"
+  },
+  {
+   "id": "ukftt-grc-2026-1610",
+   "title": "Jonathan Findlay Wilkins v The Information Commission",
+   "citation": "[2026] UKFTT 1610 (GRC)",
+   "url": "https://caselaw.nationalarchives.gov.uk/ukftt/grc/2026/1610",
+   "court": "FTT (GRC)",
+   "date": "2026-11-30",
+   "topics": [
+    "Data protection"
+   ],
+   "snippet": "2. On 8 June 2026, the applicant made a complaint to the Information Commission (the Commission) about how HML Property Management Ltd (HML) and associated entities, including B-hive Property Solutions (B-hive) had handled his personal data. The complaint was allocated the reference IC-524495-Q0S3. 3. The Commission wrote to the applicant on 20 July 2026 advising that his complaint had not yet been allocated to a case officer due to the high volume of complaints it was processing. 4. The applicant submitted further information regarding his complaint between 12 August 2026 and 26 August 2026. 5. The Commission issued an outcome to the applicant’s complaint on 26 August 2026. The applicant re"
+  },
+  {
+   "id": "ukftt-grc-2026-1609",
+   "title": "Mark Armstrong v Information Commission & Anor",
+   "citation": "[2026] UKFTT 1609 (GRC)",
+   "url": "https://caselaw.nationalarchives.gov.uk/ukftt/grc/2026/1609",
+   "court": "FTT (GRC)",
+   "date": "2026-11-30",
+   "topics": [
+    "FOI / EIR"
+   ],
+   "snippet": "2. This appeal relates to a request for information made on 31 July 2026 to the Chief Constable of Cleveland Police relating to the training of staff involved with Operation Magnolia. Operation Magnolia is an investigation into historical child abuse allegations. 3. I set out the appellant’s request, as it is relevant to the reasons he maintains the appeal should be determined. On 31 July 2025, the appellant wrote to the second respondent and requested information in the following terms: With regard to all staff members currently involved with operation magnolia. Under the freedom of information act please provide me with all the recorded information that you hold in relation to how many sta"
+  },
   {
    "id": "ewhc-admin-2026-3116",
    "title": "Ben Monks, R (on the application of) v The Secretary of State for Justice",
@@ -26,6 +63,18 @@
    "snippet": "3. I have made an anonymity order in this case, to protect the identity of the Claimant and the University and also the other students involved in the matters giving rise to this claim. Because of this anonymity order, I cannot set out in this ruling any details that might lead to the identification of any of those involved. The background set out below is therefore necessarily sparse. 4. All students at the University of ABC enter into a contract with the University on enrolment in which they agree, among other things, to abide by the University’s Regulations and policies. 5. In September 2025 the Claimant was a student at the University. At around 5am on 15 September 2025 the Claimant, alo"
   },
   {
+   "id": "ewhc-admin-2026-3065",
+   "title": "Freshveg1 Limited, R (on the application of) v Secretary of State for the Home Department",
+   "citation": "[2026] EWHC 3065 (Admin)",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2026/3065",
+   "court": "Administrative Court",
+   "date": "2026-11-27",
+   "topics": [
+    "Judicial review"
+   ],
+   "snippet": "1. This is a claim for judicial review challenging a decision dated 1 st July 2025 to revoke a sponsor licence [“the decision”]. Parties: 2. The Claimant, Freshveg1 Limited, is a limited liability company which was incorporated on 8 th October 2019. It is a small wholesaler of fruit and vegetables trading from stand 105 at New Spitalfields Market, Sherrin Road in London. 3. The Defendant is the Secretary of State for the Home Department who, so far as is relevant to this claim, grants, and can suspend or revoke, sponsor licences. Sponsorship System and Guidance: 4. Immigration Rules made pursuant to powers set out in section 3(2) of the Immigration Act 1971 provide that foreign nationals may"
+  },
+  {
    "id": "ewhc-admin-2026-3021",
    "title": "Grzegorz Zapala v Regional Court Kielce, Poland",
    "citation": "[2026] EWHC 3021 (Admin)",
@@ -36,6 +85,18 @@
     "Human rights"
    ],
    "snippet": "1. This is an extradition case about s.20 of the Extradition Act 2003 and Article 8 ECHR. The Appellant is aged 51 and is wanted for extradition to Poland. That is in conjunction with a conviction Extradition Arrest Warrant (the AW), issued on 3 March 2025, on which he was arrested on 23 April 2025 and since which he has been on conditional bail. The index offence was the theft of a TV from a sole trader, committed on 24 December 2007. For that TV-theft offence he received a 6 month suspended sentence on 24 October 2013. That 6 month suspended sentence was activated on 9 September 2014, because the Appellant had failed to comply with terms requiring payment of a fine and compensation. Extrad"
+  },
+  {
+   "id": "ewhc-admin-2026-3128",
+   "title": "Kush Ghanam v Nursing and Midwifery Council",
+   "citation": "[2026] EWHC 3128 (Admin)",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2026/3128",
+   "court": "Administrative Court",
+   "date": "2026-11-27",
+   "topics": [
+    "Other public law"
+   ],
+   "snippet": "1. This is an appeal under Article 38(1) of the Nursing and Midwifery Order 2001 against the decision of a panel of the Fitness to Practise Committee of the Respondent (“the Panel”) dated 20 January 2026. The Panel determined that the Appellant’s fitness to practise was impaired and subsequently that the appropriate sanction was to make an order suspending their name from the register maintained by the Respondent for a period of 6 months. The Panel also made an interim order suspending that registration for a period of 18 months, which had the effect of suspending registration pending resolution of this Appeal. 2. The Appellant also applied for a Costs Protection Order, pursuant to CPR 52.19"
   },
   {
    "id": "ewhc-admin-2026-3118",
@@ -344,6 +405,18 @@
     "FOI / EIR"
    ],
    "snippet": "to the appeal 1. This appeal concerns a decision of the Information Commission (formerly the Information Commissioner) (the “ IC ” ) dated 16 April 2025, reference IC-294134-K4S4 (the “ Decision Notice ” ). The Decision Notice was in connection with information connected to or generated by the former Prime Minister Boris Johnson ’ s trip to Kyiv in April 2022. 2. On 9 October 2023, the Appellant made an information request to the Cabinet Office ( “ the CO ” ) in the following terms: “I would like to request more details on Boris’s briefing notes going into the unannounced 9 April 2022 trip. I would be grateful if you could provide me with the following information: • All briefing notes prepa"
+  },
+  {
+   "id": "ewca-civ-2026-1496",
+   "title": "Anne Marie Harris v The Borough Council of Sandwell",
+   "citation": "[2026] EWCA Civ 1496",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1496",
+   "court": "Court of Appeal (Civil)",
+   "date": "2026-11-23",
+   "topics": [
+    "Housing"
+   ],
+   "snippet": "3. Ms Harris was granted an introductory tenancy of 29 Eden Grove, West Bromwich, commencing on 24 March 2022. Various allegations of noise nuisance and anti-social behaviour were made against her throughout the tenancy. On 2 September 2022, the Council served a notice to extend the introductory tenancy by 6 months in accordance with section 125 A of the HA 1996 , extending the trial period until 24 September 2023. 4. On 6 January 2023, the Council served Ms Harris with a Notice to Terminate the tenancy under section 128 of the HA 1996 . Based on that Notice, the Council brought the first set of possession proceedings against Ms Harris on 3 March 2023 (“the First Possession Proceedings”). 5."
   },
   {
    "id": "ewhc-kb-2026-3036",
