@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "decisions": [
+  {
+   "id": "ewhc-admin-2026-3189",
+   "title": "Aubrey Weis, R (on the application of) v The Commissioners for HMRC",
+   "citation": "[2026] EWHC 3189 (Admin)",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2026/3189",
+   "court": "Administrative Court",
+   "date": "2026-12-09",
+   "topics": [
+    "Judicial review"
+   ],
+   "snippet": "1. The Claimant, Mr Aubrey Weis, challenges the decision of the Defendant, the Commissioners for His Majesty’s Revenue and Customs, dated 10 May 2019 to issue closure notices pursuant to s.28 A Taxes Management Act 1970 (hereafter “ the 1970 Act ”) for the then open statutory enquiries into the Claimant’s Self-Assessment Tax Returns (hereafter “SATRs”) for each of the tax years ending 5 April 2006 and 5 April 2008 to 5 April 2013. The Claimant, represented by Mr Ben Elliott and Ms Calypso Blaj, lacks capacity to litigate, and accordingly brings these proceedings by his Litigation Friend. Permission was granted by Sheldon J on 1 October 2025. 2. The decision of the Defendant, represented by M"
+  },
   {
    "id": "ewhc-admin-2026-3233",
    "title": "CBE, R (on the application of) v Secretary of State for Defence",
@@ -3555,59 +3567,6 @@
     "Employment"
    ],
    "snippet": "10. E is now aged six. Her mother is from another European country (which I will call Country A) and came to the UK in 2016. She has remained living here since then. She is in full-time employment. 11. The MGM is also a national of Country A. She first moved to the UK in 2020 in order to be assessed as a carer for E during the course of the previous care proceedings referred to below. She has remained living here since then. 12. The Local Authority first became involved prior to E’s birth following a referral from the maternity unit at the hospital the mother was attending. A number of concerns were identified about aspects of the mother’s life. Shortly after E was born, further concerns wer"
-  },
-  {
-   "id": "ukftt-grc-2026-1270",
-   "title": "Debbie Deboo v The Information Commissioner",
-   "citation": "[2026] UKFTT 1270 (GRC)",
-   "url": "https://caselaw.nationalarchives.gov.uk/ukftt/grc/2026/1270",
-   "court": "FTT (GRC)",
-   "date": "2026-09-09",
-   "topics": [
-    "FOI / EIR",
-    "Data protection"
-   ],
-   "snippet": "1. These proceedings concern an application (the “Application”) under section 166(2) of the Data Protection Act 2018 (“DPA 2018”) for an order to progress the Applicant’s complaints against Fa Joes Public House (“Fa Joes”) regarding its response to the Applicant’s Data Subject Access Request (“DSAR”). The complaint was submitted to the Information Commissioner (“IC”) on 30 March 2026 and was dealt with under reference IC-497446-F1C0. 2. On 7 July 2026, the IC’s case officer attempted to contact Fa Joes on several occasions throughout the day using the telephone number publicly available online. However, despite multiple attempts, no response was received from the organisation. The case offic"
-  },
-  {
-   "id": "ukftt-grc-2026-1281",
-   "title": "Derrick Welsh v The Information Commissioner",
-   "citation": "[2026] UKFTT 1281 (GRC)",
-   "url": "https://caselaw.nationalarchives.gov.uk/ukftt/grc/2026/1281",
-   "court": "FTT (GRC)",
-   "date": "2026-09-09",
-   "topics": [
-    "FOI / EIR",
-    "Data protection",
-    "Licensing & regulation"
-   ],
-   "snippet": "Notice: The Decision Notice of the Commissioner dated 17 December 2025, reference IC-385911-F7S0, relating to the Request. Duty to Inform: The duty of a public authority to confirm whether or not it holds information which is requested, pursuant to section 1(1)(a) (set out in paragraph 28). Duty to Disclose: The duty of a public authority to communicate requested information which it holds, pursuant to section 1(1)(b) (set out in paragraph 28). Fees Regulations: The Freedom of Information and Data Protection (Appropriate Limit and Fees) Regulation 2004. FOIA: The Freedom of Information Act 2000 . Request: The request for information made to the Authority by the Appellant dated 1 March 2025 ,"
-  },
-  {
-   "id": "ewhc-ch-2026-2324",
-   "title": "IRB-Brasil Resseguros S.A., Re",
-   "citation": "[2026] EWHC 2324 (Ch)",
-   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2026/2324",
-   "court": "Chancery Division",
-   "date": "2026-09-09",
-   "topics": [
-    "Licensing & regulation"
-   ],
-   "snippet": "4. IRB is an insurance company, whose UK branch is regulated by the Prudential Regulation Authority (“the PRA”) and the Financial Conduct Authority (“FCA”). 5. The Transferee, Community Reinsurance Corporation Limited (“Community Re”) is an insurance company registered in England and Wales and is authorised to carry on business as a general insurer in the UK. It is regulated by the PRA and the FCA. It is a subsidiary of Carrick UK Holdings Company Limited (“Carrick”) and is part of the Carrick group, a Bermuda-based group specialising in non-life legacy insurance, reinsurance, and run-off solutions, which was acquired in January 2024 by Northlight QIAIF, an Irish regulated entity managed by "
-  },
-  {
-   "id": "ukftt-grc-2026-1269",
-   "title": "Paul McGrath v The Information Commissioner",
-   "citation": "[2026] UKFTT 1269 (GRC)",
-   "url": "https://caselaw.nationalarchives.gov.uk/ukftt/grc/2026/1269",
-   "court": "FTT (GRC)",
-   "date": "2026-09-09",
-   "topics": [
-    "FOI / EIR",
-    "Data protection",
-    "Education & SEND"
-   ],
-   "snippet": "1. These proceedings concern an application (the “Application”) under section 166(2) of the Data Protection Act 2018 (“DPA 2018”) for an order to progress the Applicant’s complaints against St Francis Primary School (“the School”) in relation to its handling of personal data, specifically an erasure request. The complaint was submitted to the Information Commissioner (“IC”) on 13 February 2026 and was dealt with under reference IC-480922-X0N1. 2. On 22 July 2026, the IC’s case officer sent an email to the School advising them that the IC had received a complaint from the Applicant about how they had handled personal data. The case officer further advised that they were breach of data protect"
   }
  ]
 }
