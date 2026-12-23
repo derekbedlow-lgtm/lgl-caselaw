@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "decisions": [
+  {
+   "id": "ewhc-admin-2026-3415",
+   "title": "Carerose Cares Limited, R (on the application of) v Secretary of State for the Home Department",
+   "citation": "[2026] EWHC 3415 (Admin)",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2026/3415",
+   "court": "Administrative Court",
+   "date": "2026-12-21",
+   "topics": [
+    "Judicial review"
+   ],
+   "snippet": "1. The claimant, Carerose Cares Ltd, is a company employing care workers. On 2 January 2026 the defendant, the Secretary of State for the Home Department, made a decision removing the claimant from the register of licensed sponsors and revoking its licence to sponsor workers from abroad or workers already in the United Kingdom who require a licence to work. The decision was expressly made on the ground that the defendant was satisfied on the balance of probabilities that the claimant was failing to comply with its sponsor duties. 2. Permission was granted by Christopher Kennedy KC sitting as a deputy judge of this Court. In the same decision, he refused interim relief. 3. The hearing, which "
+  },
   {
    "id": "ewhc-admin-2026-3457",
    "title": "KWG, R (on the application of) v The Commissioners for HMRC",
@@ -3880,42 +3892,6 @@
     "Other public law"
    ],
    "snippet": "Approved by the court for handing down. Sex Matters v Director of Public Prosecutions 1. This is the judgment of the Court. Introduction 2. The claimant challenges the legality of guidance issued by the Director of Public Prosecutions (“DPP”) to specialist Crown Prosecutors who prosecute rape and sexual assault cases. The relevant part of the guidance is entitled Deception as to Sex (“the Deception Guidance”) and forms part of the Rape and Sexual Offences (“RASSO”) legal guidance. The core of the claimant’s case is that the Deception Guidance is legally flawed because it is premised on the basis that a suspect’s deception as to their asserted gender identity is capable of vitiating the compl"
-  },
-  {
-   "id": "ewhc-admin-2026-2437",
-   "title": "Neil Cox v Director of Public Prosecutions",
-   "citation": "[2026] EWHC 2437 (Admin)",
-   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2026/2437",
-   "court": "Administrative Court",
-   "date": "2026-09-23",
-   "topics": [
-    "Other public law"
-   ],
-   "snippet": "Cox v DPP 1. This is the judgment of the court. 2. On the morning of 22 August 2023 the Appellant, Mr Neil Cox, was walking along a public footpath called Middlewood Way in the vicinity of Macclesfield. He was entirely naked. Whilst walking on the footpath he encountered an off-duty Detective Chief Inspector out for a morning jog, and then two women, each on their own, on their way to work. 3. The Appellant was subsequently charged with one offence of disorderly or threatening behaviour likely to cause harassment, alarm or distress, contrary to section 5 of the Public Order Act 1986 (“ the 1986 Act ”). On 26 April 2024, following a trial at Crewe Magistrates’ Court, he was convicted of that "
-  },
-  {
-   "id": "ukftt-grc-2026-1337",
-   "title": "PETER MARSHALL v THE INFORMATION COMMISSIONER",
-   "citation": "[2026] UKFTT 1337 (GRC)",
-   "url": "https://caselaw.nationalarchives.gov.uk/ukftt/grc/2026/1337",
-   "court": "FTT (GRC)",
-   "date": "2026-09-23",
-   "topics": [
-    "FOI / EIR"
-   ],
-   "snippet": "4. We understand that an EV pillar (\"EVP\") is an outdoor hub located in a cabinet that distributes electrical power from the grid to multiple electric vehicle charging points. The Request relates to an EVP located in Lisson Grove in Westminster. It appears that the EVP in question, when initially installed, was placed against or very close to a wall. This can be seen in a photograph on page 38 of the Bundle. In about August 2022 it was subsequently moved away from the wall and further into the pavement as can be seen in the photograph at page 40. We were told (and it appears from the photographs) that when being moved it was also enlarged. 5. The Request (dated 29 April 2025 and given ref 39"
-  },
-  {
-   "id": "ukftt-grc-2026-1336",
-   "title": "SUE HESELTON v THE INFORMATION COMMISSIONER",
-   "citation": "[2026] UKFTT 1336 (GRC)",
-   "url": "https://caselaw.nationalarchives.gov.uk/ukftt/grc/2026/1336",
-   "court": "FTT (GRC)",
-   "date": "2026-09-23",
-   "topics": [
-    "FOI / EIR"
-   ],
-   "snippet": "to the appeal 1. This appeal concerns a decision of the Information Commissioner (the “ IC ” ) dated 17 June 2024, reference IC-286965-G5W5 (the “ Decision ” ). The Decision was in connection with a request for information from the Office of the Public Guardian (“OPG”). The OPG is an executive agency of the Ministry of Justice (“the MOJ”), so the MOJ is the relevant public authority for this appeal. 2. The Appellant made an information request to the MOJ on 14 January 2024 (the “Request”) in the following terms: “ Please may I have the exact parts of all policies, protocols, procedures, codes and legislations/Acts covering why any details of information gained/disclosed by OPG investigations"
   }
  ]
 }
